@@ -1,6 +1,7 @@
 # Netflix Clone 🎬
 
-A full-stack Netflix clone built with **React.js, Tailwind CSS, Zustand** (frontend) and **Node.js, Express, MongoDB** (backend).  
+A full-stack Netflix clone built with **React.js, Tailwind CSS, Zustand** (frontend) and **Node.js, Express, MongoDB** (backend).
+This project is for educational purposes only.
 
 ---
 
